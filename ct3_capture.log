@@ -1,0 +1,84 @@
+2025-09-17 22:16:02,740 - CT3Capture - INFO - Proxy started with queue size: 10000
+2025-09-17 22:16:02,965 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:02,966 - CT3Capture - INFO - Starting proxy server on 0.0.0.0:3454
+2025-09-17 22:16:03,022 - CT3Capture - INFO - New client connection from 127.0.0.1:55398
+2025-09-17 22:16:04,981 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:04,982 - CT3Capture - INFO - Reconnecting to upstream in 2.4 seconds (attempt 2)
+2025-09-17 22:16:07,392 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:09,398 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:09,399 - CT3Capture - INFO - Reconnecting to upstream in 2.9 seconds (attempt 3)
+2025-09-17 22:16:12,311 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:14,320 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:14,321 - CT3Capture - INFO - Reconnecting to upstream in 3.5 seconds (attempt 4)
+2025-09-17 22:16:17,838 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:19,844 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:19,844 - CT3Capture - INFO - Reconnecting to upstream in 4.1 seconds (attempt 5)
+2025-09-17 22:16:24,060 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:26,075 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:26,076 - CT3Capture - INFO - Reconnecting to upstream in 5.0 seconds (attempt 6)
+2025-09-17 22:16:31,096 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:33,109 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:33,110 - CT3Capture - INFO - Reconnecting to upstream in 6.0 seconds (attempt 7)
+2025-09-17 22:16:39,136 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:41,148 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:41,148 - CT3Capture - INFO - Reconnecting to upstream in 7.2 seconds (attempt 8)
+2025-09-17 22:16:48,377 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:16:50,381 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:16:50,382 - CT3Capture - INFO - Reconnecting to upstream in 8.6 seconds (attempt 9)
+2025-09-17 22:16:59,018 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:17:01,030 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:17:01,031 - CT3Capture - INFO - Reconnecting to upstream in 10.3 seconds (attempt 10)
+2025-09-17 22:17:11,374 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:17:13,377 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:17:13,378 - CT3Capture - INFO - Reconnecting to upstream in 12.4 seconds (attempt 11)
+2025-09-17 22:17:25,829 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:17:27,832 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:17:27,833 - CT3Capture - INFO - Reconnecting to upstream in 12.4 seconds (attempt 12)
+2025-09-17 22:17:40,280 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:17:42,284 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:17:42,285 - CT3Capture - INFO - Reconnecting to upstream in 12.4 seconds (attempt 13)
+2025-09-17 22:17:54,732 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:17:54,757 - CT3Capture - INFO - Connected to upstream server 127.0.0.1:1001
+2025-09-17 22:18:25,028 - CT3Capture - INFO - Starting capture: 127.0.0.1:1000, name=test, duration=30s
+2025-09-17 22:18:25,030 - CT3Capture - INFO - Connected to 127.0.0.1:1000
+2025-09-17 22:18:38,393 - CT3Capture - INFO - Capture complete: 0 samples, 13.36s, 0 bytes received
+2025-09-17 22:18:38,394 - CT3Capture - WARNING - No samples captured
+2025-09-17 22:19:00,235 - CT3Capture - WARNING - Proxy queue full, dropping packet (63 bytes)
+2025-09-17 22:19:53,518 - CT3Capture - INFO - Starting capture: 127.0.0.1:3454, name=test, duration=30s
+2025-09-17 22:19:53,519 - CT3Capture - INFO - New client connection from 127.0.0.1:55017
+2025-09-17 22:19:53,519 - CT3Capture - INFO - Connected to 127.0.0.1:3454
+2025-09-17 22:20:20,494 - CT3Capture - INFO - Upstream connection closed by server
+2025-09-17 22:20:20,494 - CT3Capture - INFO - Reconnecting to upstream in 2.0 seconds (attempt 1)
+2025-09-17 22:20:22,502 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:20:23,746 - CT3Capture - INFO - Capture complete: 0 samples, 30.23s, 0 bytes received
+2025-09-17 22:20:23,746 - CT3Capture - WARNING - No samples captured
+2025-09-17 22:20:24,511 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:20:24,512 - CT3Capture - INFO - Reconnecting to upstream in 2.4 seconds (attempt 2)
+2025-09-17 22:20:26,924 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:20:28,931 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:20:28,931 - CT3Capture - INFO - Reconnecting to upstream in 2.9 seconds (attempt 3)
+2025-09-17 22:20:31,844 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:20:33,851 - CT3Capture - ERROR - Error in upstream reader: timed out
+2025-09-17 22:20:33,851 - CT3Capture - INFO - Reconnecting to upstream in 3.5 seconds (attempt 4)
+2025-09-17 22:20:37,367 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:20:37,369 - CT3Capture - INFO - Connected to upstream server 127.0.0.1:1001
+2025-09-17 22:20:58,609 - CT3Capture - INFO - Starting capture: 127.0.0.1:3454, name=test, duration=30s
+2025-09-17 22:20:58,611 - CT3Capture - INFO - Connected to 127.0.0.1:3454
+2025-09-17 22:21:28,799 - CT3Capture - INFO - Capture complete: 0 samples, 30.19s, 0 bytes received
+2025-09-17 22:21:28,800 - CT3Capture - WARNING - No samples captured
+2025-09-17 22:21:39,661 - CT3Capture - INFO - Stopping proxy server...
+2025-09-17 22:22:37,001 - CT3Capture - INFO - Proxy started with queue size: 10000
+2025-09-17 22:22:37,130 - CT3Capture - INFO - Connecting to upstream server 127.0.0.1:1001
+2025-09-17 22:22:37,130 - CT3Capture - INFO - Starting proxy server on 0.0.0.0:3454
+2025-09-17 22:22:37,130 - CT3Capture - INFO - Connected to upstream server 127.0.0.1:1001
+2025-09-17 22:22:37,213 - CT3Capture - INFO - New client connection from 127.0.0.1:57868
+2025-09-17 22:22:54,747 - CT3Capture - INFO - New client connection from 127.0.0.1:57890
+2025-09-17 22:23:13,346 - CT3Capture - INFO - New client connection from 127.0.0.1:57911
+2025-09-17 22:23:21,112 - CT3Capture - INFO - Stopping proxy server...
+2025-09-17 22:23:21,213 - CT3Capture - INFO - Proxy server socket closed
+2025-09-17 22:23:25,130 - CT3Capture - INFO - Proxy server stopped
+2025-09-17 22:23:25,131 - CT3Capture - INFO - Reconnecting to upstream in 2.0 seconds (attempt 1)
+2025-09-17 22:23:32,963 - CT3Capture - INFO - Starting capture: 127.0.0.1:1001, name=test, duration=30s
+2025-09-17 22:23:32,965 - CT3Capture - INFO - Connected to 127.0.0.1:1001
+2025-09-17 22:23:55,904 - CT3Capture - INFO - Application shutting down, cleaning up resources...
+2025-09-17 22:23:55,905 - CT3Capture - INFO - Cleanup complete, exiting application

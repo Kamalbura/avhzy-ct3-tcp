@@ -1,0 +1,40 @@
+import socket
+import time
+
+# Meter TCP connection settings
+HOST = "127.0.0.1"  # Replace with your meter's IP if needed
+PORT = 1001
+DURATION_S = 30  # capture duration
+
+def main():
+    # Create TCP socket
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.connect((HOST, PORT))
+        print(f"Connected to {HOST}:{PORT}")
+
+        s.settimeout(0.5)  # Short timeout for non-blocking read
+
+        start_time = time.time()
+        total_readings = 0
+
+        while True:
+            # Stop after 30 seconds
+            if time.time() - start_time >= DURATION_S:
+                break
+
+            try:
+                data = s.recv(4096)  # Read as much as available
+                if data:
+                    # Count non-empty lines
+                    lines = [line for line in data.decode().split("\n") if line.strip()]
+                    total_readings += len(lines)
+            except socket.timeout:
+                pass  # No data in this short interval, continue
+
+        elapsed = time.time() - start_time
+        print(f"30-second capture completed")
+        print(f"Total readings received: {total_readings}")
+        print(f"Effective readings per second: {total_readings / elapsed:.2f}")
+
+if __name__ == "__main__":
+    main()
